@@ -1,0 +1,8 @@
+{
+  "name": "Remix Relief Swarm",
+  "description": "Hyderabad flood relief logistics simulator powered by OpenStreetMap, React Leaflet, OSRM road routing, Nominatim location search, live Open-Meteo weather, and deterministic dispatch agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
